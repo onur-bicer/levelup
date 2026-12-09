@@ -1,0 +1,40 @@
+# ── Kişisel veri: asla depoya girmez / Personal data: never commit ──
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+levelup-yedek-*.json
+*yedek*.json
+*backup*.json
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Geliştiricinin kendi çalışma notları ve yerel yapay zekâ ayarları
+DEVAM_NOTLARI.md
+.claude/
+*.local.json
+
+# ── Derleme çıktıları / Build output ──
+build/
+dist/
+installer/Output/
+levelup_app/build/
+levelup_app/.dart_tool/
+levelup_app/.flutter-plugins
+levelup_app/.flutter-plugins-dependencies
+levelup_app/windows/flutter/ephemeral/
+*.iml
+.idea/
+.vscode/
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# brag video çalışma dosyaları (son video docs/ altına kopyalanır)
+brag-output*/

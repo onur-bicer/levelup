@@ -1,0 +1,14 @@
+﻿LevelUp 1.0.0
+
+LevelUp is a Windows app for your habits, goals, exams, workouts and journal in one place. Focus sessions start as a flight across a world map.
+
+Good to know:
+- No account, no internet needed. Your data stays on this computer, in %APPDATA%\com.levelup.
+- Uninstalling keeps your data, so a reinstall picks up where you left off. To erase everything, use Settings > Delete all data in the app first.
+- Hide the sections you don't use (for example Exams or Gym) in Settings > Sections.
+- The app is in English and Turkish; switch in Settings > Language.
+
+Open source under Apache-2.0. Source code and build-it-yourself steps:
+https://github.com/onur-bicer/levelup
+
+City data: countries-states-cities-database (dr5hn), ODbL-1.0. Coastlines: Natural Earth.

@@ -1,0 +1,23 @@
+LevelUp
+Copyright 2026 Onur Biçer (github.com/onur-bicer)
+https://github.com/onur-bicer/levelup
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+ATTRIBUTION REQUIREMENT (Apache-2.0, Section 4(d)):
+Any redistribution, fork, derivative work, copy or excerpt of this code -
+in source or binary form, in whole or in part - MUST:
+  1. keep this NOTICE file (or its full text) unchanged, and
+  2. visibly credit the original project with a link to the original repository:
+     https://github.com/onur-bicer/levelup
+     in its README or documentation, and in the "About"/"Lisans" screen of any
+     distributed application.
+
+Bu kodun herhangi bir kopyası, çatalı (fork), türevi ya da alıntısı - kaynak veya
+derlenmiş, tamamı veya bir parçası - bu NOTICE dosyasını değiştirmeden korumalı ve
+özgün depoya bağlantıyla açıkça kaynak göstermelidir: https://github.com/onur-bicer/levelup
+
+Third-party data:
+- City data: countries-states-cities-database (dr5hn), ODbL-1.0.
+- Coastlines: Natural Earth (public domain).
+- Fonts and Flutter/Dart packages: see their own licenses (Settings > Lisanslar).

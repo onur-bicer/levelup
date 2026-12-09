@@ -1,0 +1,14 @@
+﻿LevelUp 1.0.0
+
+LevelUp alışkanlıklarını, hedeflerini, sınavlarını, antrenmanlarını ve günlüğünü tek yerde tutan bir Windows uygulaması. Odak sürelerini dünya haritasında bir uçuş gibi başlatırsın.
+
+Bilmen gerekenler:
+- Hesap yok, internet bağlantısı gerekmiyor. Kayıtların yalnızca bu bilgisayarda, %APPDATA%\com.levelup klasöründe durur.
+- Kaldırdığında kayıtların silinmez; yeniden kurarsan kaldığın yerden devam edersin. Hepsini silmek istersen önce uygulamadaki Ayarlar > Bütün verileri sil'i kullan.
+- Uygulama Türkçe ve İngilizce; dili Ayarlar > Dil'den değiştirebilirsin.
+- Kullanmadığın bölümleri (örneğin Sınavlar ya da Spor) Ayarlar > Bölümler'den gizleyebilirsin.
+
+Açık kaynak: Apache-2.0 lisansı. Kaynak kodu ve kendin derleme adımları:
+https://github.com/onur-bicer/levelup
+
+Şehir verisi: countries-states-cities-database (dr5hn), ODbL-1.0. Kıyı çizgileri: Natural Earth.
